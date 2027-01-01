@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-  <img alt="ALSPACE — Aldi Nugraha, Software Engineer" src="./assets/banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-motion-v2-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-motion-v2-light.svg">
+  <img alt="ALSPACE — Aldi Nugraha, Software Engineer" src="./assets/banner-motion-v2-light.svg" width="100%">
 </picture>
 
 <picture>
@@ -25,9 +25,9 @@ I care about thoughtful interfaces, reliable systems, and the beauty of keeping 
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/projects-light.svg">
-  <img alt="03 — Selected work. Recall: local-first audio transcription research on macOS. Coffee Business System: client work covering inventory, finance, and operational workflows using Go, Svelte, PostgreSQL, and Docker." src="./assets/projects-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-motion-v2-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/projects-motion-v2-light.svg">
+  <img alt="03 — Selected work. Recall: local-first audio transcription research on macOS. Coffee Business System: client work covering inventory, finance, and operational workflows using Go, Svelte, PostgreSQL, and Docker." src="./assets/projects-motion-v2-light.svg" width="100%">
 </picture>
 
 <picture>
@@ -45,7 +45,7 @@ I care about thoughtful interfaces, reliable systems, and the beauty of keeping 
 [Portfolio](https://alspace.me) · [LinkedIn](https://linkedin.com/in/aldngrha) · [Email](mailto:halo@alspace.me)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
-  <img alt="Stay curious." src="./assets/footer-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-motion-v2-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-motion-v2-light.svg">
+  <img alt="Stay curious." src="./assets/footer-motion-v2-light.svg" width="100%">
 </picture>
