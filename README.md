@@ -4,7 +4,11 @@
   <img alt="ALSPACE — Aldi Nugraha, Software Engineer" src="./assets/banner-light.svg" width="100%">
 </picture>
 
-`01 — INTRODUCTION / ~/about`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/intro-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/intro-light.svg">
+  <img alt="01 — Introduction / about" src="./assets/intro-light.svg" width="100%">
+</picture>
 
 ## Curiosity meets engineering.
 
@@ -14,42 +18,29 @@ I care about thoughtful interfaces, reliable systems, and the beauty of keeping 
 
 *Always building. Always learning.*
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/toolkit-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/toolkit-light.svg">
+  <img alt="02 — Toolkit: TypeScript, Go, Svelte, React, PostgreSQL, Docker. Also working with Linux." src="./assets/toolkit-light.svg" width="100%">
+</picture>
 
-`02 — TOOLKIT / ~/stack`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/projects-light.svg">
+  <img alt="03 — Selected work. Recall: local-first audio transcription research on macOS. Coffee Business System: client work covering inventory, finance, and operational workflows using Go, Svelte, PostgreSQL, and Docker." src="./assets/projects-light.svg" width="100%">
+</picture>
 
-| Languages | Frontend | Data & infrastructure |
-| :--- | :--- | :--- |
-| TypeScript · Go | Svelte · React | PostgreSQL · Docker · Linux |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/interests-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/interests-light.svg">
+  <img alt="04 — Explorations: Local-first computing, distributed systems, artificial intelligence, decentralized infrastructure." src="./assets/interests-light.svg" width="100%">
+</picture>
 
----
-
-`03 — SELECTED WORK / ~/projects`
-
-**Recall** — Research & development
-
-A lightweight, local-first audio transcription project exploring privacy, performance, and on-device intelligence.
-
-`Audio processing` · `Local ASR` · `macOS`
-
-**Coffee Business System** — Client work
-
-An integrated business system covering inventory, financial workflows, and operational management.
-
-`Go` · `Svelte` · `PostgreSQL` · `Docker`
-
----
-
-`04 — EXPLORATIONS / ~/interests`
-
-- **Local-first computing** — Privacy, efficiency, and user ownership.
-- **Distributed systems** — Reliability beyond a single machine.
-- **Artificial intelligence** — Practical intelligence and developer tooling.
-- **Decentralized infrastructure** — Exploring alternative system architectures.
-
----
-
-`05 — ELSEWHERE / ~/connect`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/connect-light.svg">
+  <img alt="05 — Elsewhere / connect" src="./assets/connect-light.svg" width="100%">
+</picture>
 
 [Portfolio](https://alspace.me) · [LinkedIn](https://linkedin.com/in/aldngrha) · [Email](mailto:aldi.nugrahatk@gmail.com)
 
