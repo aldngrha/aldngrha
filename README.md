@@ -42,7 +42,7 @@ I care about thoughtful interfaces, reliable systems, and the beauty of keeping 
   <img alt="05 — Elsewhere / connect" src="./assets/connect-light.svg" width="100%">
 </picture>
 
-[Portfolio](https://alspace.me) · [LinkedIn](https://linkedin.com/in/aldngrha) · [Email](mailto:aldi.nugrahatk@gmail.com)
+[Portfolio](https://alspace.me) · [LinkedIn](https://linkedin.com/in/aldngrha) · [Email](mailto:halo@alspace.me)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
