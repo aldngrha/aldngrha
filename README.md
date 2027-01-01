@@ -45,7 +45,7 @@ I care about thoughtful interfaces, reliable systems, and the beauty of keeping 
 [Portfolio](https://alspace.me) · [LinkedIn](https://linkedin.com/in/aldngrha) · [Email](mailto:halo@alspace.me)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-motion-v2-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-motion-v2-light.svg">
-  <img alt="Stay curious." src="./assets/footer-motion-v2-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-motion-v3-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-motion-v3-light.svg">
+  <img alt="Stay curious." src="./assets/footer-motion-v3-light.svg" width="100%">
 </picture>
